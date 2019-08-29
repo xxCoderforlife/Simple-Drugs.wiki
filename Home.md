@@ -3,5 +3,5 @@ Welcome to the Simple-Drugs Wiki. Here I will be explaining as best I can how to
 Here are all of the pages you need to view if you need to know anything.
 * [Commands](https://github.com/xxCoderforlife/Simple-Drugs/wiki/Commands)
 * [Permissions](https://github.com/xxCoderforlife/Simple-Drugs/wiki/Permissions) 
-* HELP/SUPPORT
+* [FAQs & How-To](https://github.com/xxCoderforlife/Simple-Drugs/wiki/FAQs-&-How-To)
 * SPIGOT PAGE
