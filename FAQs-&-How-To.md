@@ -1,9 +1,9 @@
 ### How-To Craft and Use Drugs
 
 ## Weed
-1. ![](https://i.imgur.com/A0MZZPQ.png)
+1. ![](https://i.imgur.com/GuYXyVM.png)
 2. ![](https://i.imgur.com/dkbrR2t.png)
-3. ![](https://i.imgur.com/GuYXyVM.png)
+3  ![](https://i.imgur.com/A0MZZPQ.png)
 
 
 ## Acid
