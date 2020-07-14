@@ -11,7 +11,7 @@
 ## Crafting in Stacks
 Don't try to craft in stacks. You'll get this.
 ![](https://i.imgur.com/ToWgpjt.png)
-#+BEGIN_QUOTE
-This to only prevent dupping.
-#+END_QUOTE
+***
+Only to prevent duplication 
+
 
