@@ -1,12 +1,12 @@
-### How-To Craft and Use Drugs
+**# How-To Craft and Use Drugs**
 
-# **Weed**
+**## Weed**
 ![](https://i.imgur.com/98BkjDw.png)
 
-# **Heroin**
+**## Heroin**
 ![](https://i.imgur.com/mHZ99VB.png)
 
-# Coke
+**## Coke**
 ![](https://i.imgur.com/2CVXRJ8.png)
 
 ### FQA
