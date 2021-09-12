@@ -1,4 +1,4 @@
-# Permissions
+# Permissions & Commands
 **Command** | **Permission** | **Description** | **Default**
 ------------ | ------------- | ------------- | -------------
 /drugs soberup | drugs.soberup | Removes all the effects | true
