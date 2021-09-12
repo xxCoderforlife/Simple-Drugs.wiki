@@ -6,9 +6,10 @@
 ## **Heroin**
 ![](https://i.imgur.com/mHZ99VB.png)
 
-## **Coke**
+## Coke
 ![](https://i.imgur.com/2CVXRJ8.png)
 
+### **FQA**
 **DO NOT USE THE ITEMS IN A STACK IT WILL USE ALL OF THE ITEMS.**
 
 
