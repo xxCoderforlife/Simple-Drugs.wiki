@@ -12,6 +12,10 @@
 # FQA
 * Can I use it in a stack?
 > **DO NOT USE THE ITEMS IN A STACK IT WILL USE ALL OF THE ITEMS.**
+* When are you going to update it the plugin?
+> When I have the time. I work on this for free, so please keep that in mind.
+* Can I re-write the code and use the plugin for my own use and purpose?
+> 100% Yes.
 
 
 
