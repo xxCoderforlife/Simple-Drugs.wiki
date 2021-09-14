@@ -12,7 +12,7 @@
 ## Percocet
 ![](https://i.imgur.com/ag8xjf8.png)
 
-## ACID
+## Acid
 ![](https://i.imgur.com/PcTQxuK.png)
 
 # FQA
