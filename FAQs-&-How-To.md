@@ -9,6 +9,9 @@
 ## Coke
 ![](https://i.imgur.com/2CVXRJ8.png)
 
+## Percocet
+![](https://i.imgur.com/ag8xjf8.png)
+
 # FQA
 * Can I use it in a stack?
 > **DO NOT USE THE ITEMS IN A STACK IT WILL USE ALL OF THE ITEMS.**
