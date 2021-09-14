@@ -12,6 +12,9 @@
 ## Percocet
 ![](https://i.imgur.com/ag8xjf8.png)
 
+## ACID
+![](https://i.imgur.com/PcTQxuK.png)
+
 # FQA
 * Can I use it in a stack?
 > **DO NOT USE THE ITEMS IN A STACK IT WILL USE ALL OF THE ITEMS.**
