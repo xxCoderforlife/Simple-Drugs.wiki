@@ -15,6 +15,9 @@
 ## Acid
 ![](https://i.imgur.com/PcTQxuK.png)
 
+## Molly
+![](https://imgur.com/W2QlIxN.png)
+
 # FQA
 * Can I use it in a stack?
 > **DO NOT USE THE ITEMS IN A STACK IT WILL USE ALL OF THE ITEMS.**
