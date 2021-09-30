@@ -7,4 +7,10 @@ Heroin | drugs.use.heroin | Allows Players To Use Heroin | true
 Percocet | drugs.use.percocet | Allows Players To Use Percocet  | true
 Molly | drugs.use.molly | Allows Players To Use Molly | true
 Ciggy | drugs.use.ciggy | Allows Players To Use Ciggy | true
-Acid | drugs.use.acid | Allows Players To Use Acid
+Acid | drugs.use.acid | Allows Players To Use Acid | true
+# Commands
+**Command** | **Permission** | **Description** | **Default**
+------------ | ------------- | ------------- | -------------
+drugs | drugs.main | Root Command For Simple-Drugs| true
+drugs help | drugs.help | Basic How-To | true
+drugs soberup | drugs.soberup | Removes all Effects from the Player | true
