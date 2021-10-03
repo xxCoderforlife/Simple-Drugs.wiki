@@ -14,4 +14,4 @@ Acid | drugs.use.acid | Allows Players To Use Acid | true
 drugs | drugs.main | Root Command For Simple-Drugs| true
 drugs help | drugs.help | Basic How-To | true
 drugs soberup | drugs.soberup | Removes all Effects from the Player | true
-drugs list | drugs.list | Shows all the drugs you can use.
+drugs list | drugs.list | Shows all the drugs you can use. | true
