@@ -20,6 +20,9 @@
 
 ## Ciggy
 ![](https://i.imgur.com/C6tLWOT.png)
+
+## Config
+![](https://i.imgur.com/lz4Ofi3.png)
 # FQA
 * When are you going to update it the plugin?
 > When I have the time. I work on this for free, so please keep that in mind.
